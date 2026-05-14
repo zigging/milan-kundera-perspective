@@ -5,5 +5,5 @@
 ## 安装
 
 ```
-npx skills add zackmillergoto/milan-kundera-perspective
+npx skills add zigging/milan-kundera-perspective
 ```
